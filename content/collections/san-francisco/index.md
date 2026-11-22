@@ -36,6 +36,7 @@ San Francisco Things
 - [SF Map as a video game](https://sf.thijs.gg/)
 - [Fog Today](https://fog.today/)
 - [Flatten SF](https://flattensf.com) — find the flattest route between any two points in San Francisco
+- [Small SF](https://smallsf.com/)
 
 ## Games & Fun
 
