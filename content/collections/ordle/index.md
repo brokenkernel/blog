@@ -13,7 +13,7 @@ Ordle Games
 ## Word Games
 
 - [Wordle](https://www.nytimes.com/games/wordle/index.html)
-    - [Wordle Unlimited](https://wordleunlimited.org/)
+  - [Wordle Unlimited](https://wordleunlimited.org/)
 - [Spell Bees Wax](https://spellbeeswax.com/)
 - [18 Words](https://18words.com)
 - [Don't Wordle](https://dontwordle.com/)
