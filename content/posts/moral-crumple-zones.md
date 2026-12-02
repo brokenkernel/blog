@@ -11,7 +11,7 @@ Money Quote:
 
 > Regulators, in addition to  the engineers and managers of aviation systems, have created a schizophrenic dynamic in  which automation is seen as safer and superior in most instances, unless something goes  wrong, at which point humans are regarded as safer and superior.
 
-In effect we've put into place systems which operationalise the IBM quote of “A computer can never be held accountable, therefore a computer must never make a management decision.”. However, by designing systems which separate accountability and responsibility we create "crumple zones" that absorb liability without actually providing the ability to make better systems.
+In effect we've put into place systems which operationalise the IBM quote of “A computer can never be held accountable, therefore a computer must never make a management decision.”[^3]. However, by designing systems which separate accountability and responsibility we create "crumple zones" that absorb liability without actually providing the ability to make better systems.
 
 A similar but related concept when policies are designed to be ignored. This creates a one-way accountability trap: workers are rewarded if they succeed when they ignore policies but punished if they don't succeed [^4].
 
